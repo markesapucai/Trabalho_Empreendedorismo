@@ -72,7 +72,7 @@ export default function CalculadoraPreco({ onNavigate }) {
         </div>
         <h1 style={{ fontSize: '1.85rem', fontWeight: 800 }}>Simulador de Preço e Volume</h1>
         <p style={{ color: 'var(--text-muted)', fontSize: '0.95rem' }}>
-          Calcule instantaneamente o volume em metros cúbicos ($0,03\text{ m}^3$ por saco) e o preço tabelado da coleta residencial em Lavras.
+          Calcule instantaneamente o volume em metros cúbicos (0,03 m³ por saco) e o preço tabelado da coleta residencial em Lavras.
         </p>
       </div>
 
